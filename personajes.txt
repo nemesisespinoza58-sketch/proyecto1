@@ -9,3 +9,5 @@ PERSONAJES
 8-Bella 
 9-Aurora
 10-Pocajontas
+11-Sulma
+12-Kati
